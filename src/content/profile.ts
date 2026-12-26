@@ -31,13 +31,13 @@ export type SkillGroup = {
 };
 
 export const profile = {
-  name: "Pushpita",
+  name: "Merjan Rahman",
   fullName: "", // add full name when ready
   location: "Gazipur, Bangladesh",
   email: "merjanrahman1@gmail.com",
   phone: "",
   linkedin: "",
-  resumeFile: "/Pushpita-Resume.pdf",
+  resumeFile: "/Merjan Rahman.pdf",
   education: {
     university: "Independent University, Bangladesh (IUB)",
     status: "Graduated",

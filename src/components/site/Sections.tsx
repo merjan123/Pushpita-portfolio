@@ -18,7 +18,7 @@ export function About() {
         <SectionHeading index="01" eyebrow="About" title="More About Me" />
         <div className="reveal space-y-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
           <p className="font-display text-2xl leading-snug text-foreground sm:text-3xl">
-            I am Pushpita, a university graduate from IUB, currently based in Gazipur, Bangladesh.
+            I am Merjan Rahman, a university graduate from IUB, currently based in Gazipur, Bangladesh.
           </p>
           <p>
             I am at an exciting stage of my life where I am ready to step into the professional

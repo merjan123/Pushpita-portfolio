@@ -31,7 +31,7 @@ function NotFoundComponent() {
           to="/"
           className="mt-9 inline-flex h-12 items-center justify-center rounded-full bg-primary px-8 text-[0.78rem] font-medium uppercase tracking-[0.18em] text-primary-foreground transition-colors duration-300 hover:bg-primary/90"
         >
-          Return to Pushpita's portfolio
+          Return to Merjan Rahman's portfolio
         </Link>
       </div>
     </div>
@@ -84,11 +84,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Pushpita | Personal Portfolio" },
-      { name: "description", content: "The personal portfolio of Pushpita, an IUB graduate based in Gazipur, Bangladesh." },
-      { name: "author", content: "Pushpita" },
-      { property: "og:title", content: "Pushpita | Personal Portfolio" },
-      { property: "og:description", content: "The personal portfolio of Pushpita, an IUB graduate based in Gazipur, Bangladesh." },
+      { title: "Merjan Rahman | Personal Portfolio" },
+      { name: "description", content: "The personal portfolio of Merjan Rahman, an IUB graduate based in Gazipur, Bangladesh." },
+      { name: "author", content: "Merjan Rahman" },
+      { property: "og:title", content: "Merjan Rahman | Personal Portfolio" },
+      { property: "og:description", content: "The personal portfolio of Merjan Rahman, an IUB graduate based in Gazipur, Bangladesh." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

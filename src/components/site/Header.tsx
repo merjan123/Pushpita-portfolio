@@ -13,9 +13,9 @@ export function Header() {
         <a
           href="#top"
           className="font-display text-2xl font-medium tracking-wide"
-          aria-label="Pushpita, back to top"
+          aria-label="Merjan Rahman, back to top"
         >
-          Pushpita<span className="text-rose-deep">.</span>
+          Merjan Rahman<span className="text-rose-deep">.</span>
         </a>
 
         <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">

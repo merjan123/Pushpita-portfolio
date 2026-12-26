@@ -26,7 +26,7 @@ export function Hero() {
             className="hero-rise mt-8 font-display text-6xl leading-[0.98] font-medium sm:text-7xl lg:text-[6.5rem]"
             style={delay("0.1s")}
           >
-            Hello, I'm <em className="text-rose-deep">Pushpita.</em>
+            Hello, I'm <em className="text-rose-deep">Merjan Rahman.</em>
           </h1>
 
           <p
@@ -67,13 +67,13 @@ export function Hero() {
           />
           <div
             role="img"
-            aria-label="Portrait of Pushpita"
+            aria-label="Portrait of Merjan Rahman"
             className="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-t-full shadow-soft"
             style={{ backgroundImage: "var(--gradient-champagne)" }}
           >
             <img
               src="/assets/portrait.jpg"
-              alt="Pushpita portrait"
+              alt="Merjan Rahman portrait"
               className="absolute inset-0 w-full h-full object-cover"
             />
             <span className="absolute inset-4 rounded-t-full border border-background/50" />

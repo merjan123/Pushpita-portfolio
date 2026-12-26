@@ -15,9 +15,9 @@ import {
   Work,
 } from "@/components/site/Sections";
 
-const title = "Pushpita | Personal Portfolio & Professional Profile";
+const title = "Merjan Rahman | Personal Portfolio & Professional Profile";
 const description =
-  "Explore Pushpita's professional portfolio, educational background, career aspirations, projects, and personal interests. A graduate from IUB based in Gazipur, Bangladesh, currently exploring career opportunities.";
+  "Explore Merjan Rahman's professional portfolio, educational background, career aspirations, projects, and personal interests. A graduate from IUB based in Gazipur, Bangladesh, currently exploring career opportunities.";
 
 // The home route ships no og:image, so serve-time hosting can inject the
 // project's social preview (explicit og:image or latest screenshot).
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
       {
         name: "keywords",
         content:
-          "Pushpita Portfolio, IUB Graduate, Graduate Portfolio Bangladesh, Personal Portfolio Bangladesh, Job Seeker Bangladesh, Professional Portfolio, Gazipur Bangladesh",
+          "Merjan Rahman Portfolio, IUB Graduate, Graduate Portfolio Bangladesh, Personal Portfolio Bangladesh, Job Seeker Bangladesh, Professional Portfolio, Gazipur Bangladesh",
       },
       { property: "og:title", content: title },
       { property: "og:description", content: description },

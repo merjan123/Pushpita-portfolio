@@ -100,7 +100,7 @@ export function Resume() {
                   <DialogTitle className="font-display text-2xl font-medium">
                     Resume preview
                   </DialogTitle>
-                  <DialogDescription>A summary of Pushpita's resume.</DialogDescription>
+                  <DialogDescription>A summary of Merjan Rahman's resume.</DialogDescription>
                 </DialogHeader>
                 <ResumeSheet />
               </DialogContent>

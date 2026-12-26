@@ -7,7 +7,7 @@ export function Footer() {
         <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="font-display text-4xl font-medium">
-              Pushpita<span className="text-rose">.</span>
+              Merjan Rahman<span className="text-rose">.</span>
             </p>
             <p className="mt-3 font-display text-xl text-ink-foreground/80 italic">
               Building My Future, One Opportunity at a Time.
@@ -35,7 +35,7 @@ export function Footer() {
           </ul>
         </nav>
         <p className="mt-10 text-sm text-ink-foreground/70">
-          © 2026 Pushpita. All Rights Reserved.
+          © 2026 Merjan Rahman. All Rights Reserved.
         </p>
       </div>
     </footer>
