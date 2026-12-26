@@ -67,13 +67,15 @@ export function Hero() {
           />
           <div
             role="img"
-            aria-label="Portrait of Pushpita, to be added"
+            aria-label="Portrait of Pushpita"
             className="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-t-full shadow-soft"
             style={{ backgroundImage: "var(--gradient-champagne)" }}
           >
-            <span className="font-display text-[11rem] leading-none text-background/80 italic select-none">
-              P
-            </span>
+            <img
+              src="/assets/portrait.jpg"
+              alt="Pushpita portrait"
+              className="absolute inset-0 w-full h-full object-cover"
+            />
             <span className="absolute inset-4 rounded-t-full border border-background/50" />
           </div>
           <div className="absolute -bottom-6 -left-4 flex items-center gap-3 rounded-2xl border border-border bg-card px-5 py-4 shadow-soft sm:-left-8">
